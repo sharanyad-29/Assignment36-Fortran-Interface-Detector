@@ -1,0 +1,1191 @@
+=====================================
+TEST 01
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 02
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 03
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: UNKNOWN
+[ERROR] Procedure not found
+[SUGGESTION] Add procedure definition or fix procedure name.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 1
+[INFO] Validation completed
+
+=====================================
+TEST 04
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got INTEGER
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 05
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 06
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 3
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 07
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 0
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 08
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: COMPUTE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 09
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 2
+Type Errors : 2
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 10
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 11
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 12
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got INTEGER
+[SUGGESTION] Use matching datatypes in caller and callee.
+[ERROR] Type mismatch: expected INTEGER, got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 2
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 13
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 14
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got INTEGER
+[SUGGESTION] Use matching datatypes in caller and callee.
+[ERROR] Type mismatch: expected INTEGER, got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 2
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 15
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Procedure not found
+[SUGGESTION] Add procedure definition or fix procedure name.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 1
+[INFO] Validation completed
+
+=====================================
+TEST 16
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 3
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 17
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 0
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 18
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: ABC
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 19
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 3
+Type Errors : 3
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 20
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(4), got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 21
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 22
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: UPDATE
+[INFO] Expected INTENT(OUT)
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 23
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 24
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 25
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 26
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 27
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(8), got REAL(16)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 28
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: UNKNOWN
+[ERROR] Procedure not found
+[SUGGESTION] Add procedure definition or fix procedure name.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 1
+[INFO] Validation completed
+
+=====================================
+TEST 29
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 30
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 3, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 31
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 32
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 33
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected None, got INTEGER
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 34
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 3, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 35
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 1, got 4
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 36
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 37
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected REAL(16), got REAL(4)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 38
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: COMPUTE
+[ERROR] Procedure not found
+[SUGGESTION] Add procedure definition or fix procedure name.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 1
+[INFO] Validation completed
+
+=====================================
+TEST 39
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 40
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 4, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 41
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 42
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 43
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: ABC
+[ERROR] Procedure not found
+[SUGGESTION] Add procedure definition or fix procedure name.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 1
+[INFO] Validation completed
+
+=====================================
+TEST 44
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 45
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 46
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 47
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 48
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Unknown variable X
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 49
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Type mismatch: expected INTEGER, got REAL(8)
+[SUGGESTION] Use matching datatypes in caller and callee.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 1
+Rank Errors : 0
+Argument Count Errors : 0
+Missing Procedures : 0
+[INFO] Validation completed
+
+=====================================
+TEST 50
+=====================================
+[INFO] Global signature database created
+
+=========================
+EXTRACTION REPORT
+=========================
+Procedures Found : 1
+Duplicate Procedures : 0
+[INFO] Checking procedure: SOLVE
+[ERROR] Argument count mismatch: expected 2, got 1
+[SUGGESTION] Verify number of arguments passed.
+
+=========================
+VALIDATION REPORT
+=========================
+Calls Checked : 1
+Type Errors : 0
+Rank Errors : 0
+Argument Count Errors : 1
+Missing Procedures : 0
+[INFO] Validation completed
+

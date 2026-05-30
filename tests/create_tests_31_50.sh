@@ -1,0 +1,285 @@
+#!/bin/bash
+
+# TEST31
+cat > test31/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test31/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+LOGICAL :: X
+END SUBROUTINE
+EOF
+
+# TEST32
+cat > test32/caller.f90 << 'EOF'
+PROGRAM TEST
+CHARACTER(20) :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test32/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL :: X
+END SUBROUTINE
+EOF
+
+# TEST33
+cat > test33/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test33/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+CHARACTER(10) :: X
+END SUBROUTINE
+EOF
+
+# TEST34
+cat > test34/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test34/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X,Y,Z)
+REAL :: X,Y,Z
+END SUBROUTINE
+EOF
+
+# TEST35
+cat > test35/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: A,B,C,D
+CALL SOLVE(A,B,C,D)
+END PROGRAM
+EOF
+
+cat > test35/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(A)
+REAL :: A
+END SUBROUTINE
+EOF
+
+# TEST36
+cat > test36/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER(8) :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test36/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+INTEGER(2) :: X
+END SUBROUTINE
+EOF
+
+# TEST37
+cat > test37/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL(4) :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test37/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL(16) :: X
+END SUBROUTINE
+EOF
+
+# TEST38
+cat > test38/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER :: X
+CALL COMPUTE(X)
+END PROGRAM
+EOF
+
+cat > test38/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+INTEGER :: X
+END SUBROUTINE
+EOF
+
+# TEST39
+cat > test39/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test39/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X,Y)
+CHARACTER(20) :: X
+INTEGER :: Y
+END SUBROUTINE
+EOF
+
+# TEST40
+cat > test40/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: A
+CALL SOLVE(A)
+END PROGRAM
+EOF
+
+cat > test40/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(A,B,C,D)
+REAL :: A,B,C,D
+END SUBROUTINE
+EOF
+
+# TEST41
+cat > test41/caller.f90 << 'EOF'
+PROGRAM TEST
+LOGICAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test41/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+CHARACTER(5) :: X
+END SUBROUTINE
+EOF
+
+# TEST42
+cat > test42/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test42/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+INTEGER(8) :: X
+END SUBROUTINE
+EOF
+
+# TEST43
+cat > test43/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL ABC(X)
+END PROGRAM
+EOF
+
+cat > test43/callee.f90 << 'EOF'
+SUBROUTINE XYZ(X)
+REAL :: X
+END SUBROUTINE
+EOF
+
+# TEST44 (CORRECT)
+cat > test44/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test44/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL :: X
+END SUBROUTINE
+EOF
+
+# TEST45 (CORRECT)
+cat > test45/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER :: N
+CALL SOLVE(N)
+END PROGRAM
+EOF
+
+cat > test45/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(N)
+INTEGER :: N
+END SUBROUTINE
+EOF
+
+# TEST46 (CORRECT)
+cat > test46/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL(8) :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test46/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL(8) :: X
+END SUBROUTINE
+EOF
+
+# TEST47
+cat > test47/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test47/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL :: X(10)
+END SUBROUTINE
+EOF
+
+# TEST48
+cat > test48/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL :: X(10)
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test48/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+REAL :: X
+END SUBROUTINE
+EOF
+
+# TEST49
+cat > test49/caller.f90 << 'EOF'
+PROGRAM TEST
+REAL(8) :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test49/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X)
+INTEGER :: X
+END SUBROUTINE
+EOF
+
+# TEST50
+cat > test50/caller.f90 << 'EOF'
+PROGRAM TEST
+INTEGER :: X
+CALL SOLVE(X)
+END PROGRAM
+EOF
+
+cat > test50/callee.f90 << 'EOF'
+SUBROUTINE SOLVE(X,Y)
+REAL :: X
+INTEGER :: Y
+END SUBROUTINE
+EOF
+
+echo "Tests 31-50 created successfully"

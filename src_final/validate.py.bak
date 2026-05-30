@@ -1,0 +1,177 @@
+import re
+import json
+import sys
+
+with open("signatures.db") as f:
+    db = json.load(f)
+
+caller_file = sys.argv[1]
+
+with open(caller_file) as f:
+    lines = f.readlines()
+
+variables = {}
+
+# Extract caller variable declarations
+for line in lines:
+
+    line = line.strip()
+
+    # REAL declarations
+    if "REAL" in line.upper() and "::" in line:
+
+        match = re.search(
+            r"REAL\((\d+)\)(.*)::\s*(.*)",
+            line,
+            re.IGNORECASE
+        )
+
+        if match:
+
+            kind = f"REAL({match.group(1)})"
+
+            vars_decl = [
+                v.strip().upper()
+                for v in match.group(3).split(",")
+            ]
+
+            for var in vars_decl:
+
+                clean_var = var.split("(")[0]
+
+                rank = 0
+
+                if "(" in var and ")" in var:
+
+                    inside = var[
+                        var.find("(")+1:var.find(")")
+                    ]
+
+                    rank = inside.count(",") + 1
+
+                variables[clean_var] = {
+                    "type": kind,
+                    "rank": rank
+                }
+
+    # INTEGER declarations
+    elif "INTEGER" in line.upper() and "::" in line:
+
+        vars_decl = [
+            v.strip().upper()
+            for v in line.split("::")[1].split(",")
+        ]
+
+        for var in vars_decl:
+
+            clean_var = var.split("(")[0]
+
+            rank = 0
+
+            if "(" in var and ")" in var:
+
+                inside = var[
+                    var.find("(")+1:var.find(")")
+                ]
+
+                rank = inside.count(",") + 1
+
+            variables[clean_var] = {
+                "type": "INTEGER",
+                "rank": rank
+            }
+
+# Detect CALL statements
+for line in lines:
+
+    line = line.strip()
+
+    if line.upper().startswith("CALL"):
+
+        match = re.search(
+            r"CALL\s+(\w+)\((.*?)\)",
+            line,
+            re.IGNORECASE
+        )
+
+        if match:
+
+            proc = match.group(1).upper()
+
+            actual_args = [
+                a.strip().upper()
+                for a in match.group(2).split(",")
+                if a.strip()
+            ]
+
+            print(f"[INFO] Checking procedure: {proc}")
+
+            # Procedure existence
+            if proc not in db:
+
+                print("[ERROR] Procedure not found")
+
+                continue
+
+            sig = db[proc]
+
+            expected_args = sig["args"]
+
+            # Argument count mismatch
+            if len(actual_args) != len(expected_args):
+
+                print(
+                    f"[ERROR] Argument count mismatch:"
+                    f" expected {len(expected_args)},"
+                    f" got {len(actual_args)}"
+                )
+
+                continue
+
+            # Validate each argument
+            for i, arg in enumerate(actual_args):
+
+                if arg not in variables:
+
+                    print(
+                        f"[ERROR] Unknown variable {arg}"
+                    )
+
+                    continue
+
+                actual_type = variables[arg]["type"]
+
+                expected_type = sig["types"][i]
+
+                # Type mismatch
+                if actual_type != expected_type:
+
+                    print(
+                        f"[ERROR] Type mismatch:"
+                        f" expected {expected_type},"
+                        f" got {actual_type}"
+                    )
+
+                # Rank mismatch
+                actual_rank = variables[arg]["rank"]
+
+                expected_rank = sig["ranks"][i]
+
+                if actual_rank != expected_rank:
+
+                    print(
+                        f"[ERROR] Rank mismatch:"
+                        f" expected rank {expected_rank},"
+                        f" got rank {actual_rank}"
+                    )
+
+                # INTENT info
+                expected_intent = sig["intent"][i]
+
+                if expected_intent:
+
+                    print(
+                        f"[INFO] Expected INTENT({expected_intent})"
+                    )
+
+print("[INFO] Validation completed")
